@@ -1,0 +1,6 @@
+{
+  "name": "Vizag Dentist",
+  "description": "Mobile-first, high-converting dental clinic landing page for Visakhapatnam, optimized for Meta Ads traffic with an integrated appointment scheduler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
